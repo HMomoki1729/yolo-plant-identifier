@@ -1,7 +1,7 @@
 [project]
 name = "yolo-plant-identifier"
 version = "0.1.0"
-description = "Add your description here"
+description = "Identify plant species from photos using YOLO and iNaturalist data. (Unofficial)"
 authors = [
     { name = "HMomoki1729", email = "momoki-h@asahi.com" }
 ]
@@ -11,9 +11,5 @@ dependencies = [
     "ultralytics>=8.4.236",
 ]
 
-[project.scripts]
-yolo-plant-identifier = "yolo_plant_identifier:main"
-
-[build-system]
-requires = ["uv_build>=0.12.19,<0.13.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
