@@ -1,0 +1,443 @@
+﻿observation_id,observed_on,taxon_id,name,scientific_name,rank,quality_grade,latitude,longitude,observation_url
+415384125,2026-11-18,142583,ノキシノブ属,Lepisorus,genus,needs_id,34.756564695,135.3523764996,https://www.inaturalist.org/observations/415384125
+414623900,2026-11-14,76949,ビワ,Eriobotrya japonica,species,research,34.7593101875,135.3500200172,https://www.inaturalist.org/observations/414623900
+414615893,2026-11-14,1121982,ナガサキハリガネゴケ,Ptychostomum capillare,species,needs_id,34.7582139782,135.3493672893,https://www.inaturalist.org/observations/414615893
+414615718,2026-11-14,429227,ハイゴケ,Hypnum plumaeforme,species,needs_id,34.75830807,135.34932877,https://www.inaturalist.org/observations/414615718
+414616661,2026-11-14,210990,クチナシ,Gardenia jasminoides,species,research,34.7585762002,135.3510909333,https://www.inaturalist.org/observations/414616661
+414614618,2026-11-14,52492,コシダ,Dicranopteris linearis,species,needs_id,34.75830416,135.34925289,https://www.inaturalist.org/observations/414614618
+414614539,2026-11-14,79148,セイタカアワダチソウ,Solidago altissima,species,research,34.7584055755,135.3493127431,https://www.inaturalist.org/observations/414614539
+414616609,2026-11-14,122208,コモウセンゴケ,Drosera spatulata,species,needs_id,34.7575554064,135.3513859978,https://www.inaturalist.org/observations/414616609
+414614551,2026-11-14,1421680,ツクシハギ,Lespedeza homoloba,species,needs_id,34.7583961928,135.3493558544,https://www.inaturalist.org/observations/414614551
+414614226,2026-11-14,210990,クチナシ,Gardenia jasminoides,species,research,34.7583954607,135.3493757063,https://www.inaturalist.org/observations/414614226
+414614240,2026-11-14,127010,ナンテン,Nandina domestica,species,research,34.758440779,135.349504367,https://www.inaturalist.org/observations/414614240
+417392550,2026-11-14,210990,クチナシ,Gardenia jasminoides,species,needs_id,34.7583390152,135.3493063254,https://www.inaturalist.org/observations/417392550
+414614202,2026-11-14,429261,ヒサカキ,Eurya japonica,species,research,34.75830981,135.34934722,https://www.inaturalist.org/observations/414614202
+414614043,2026-11-14,474638,ヤマハゼ,Toxicodendron sylvestre,species,needs_id,34.75827922,135.34940055,https://www.inaturalist.org/observations/414614043
+414613621,2026-11-14,52672,オシダ属,Dryopteris,genus,needs_id,34.75841791,135.34956522,https://www.inaturalist.org/observations/414613621
+414617714,2026-11-14,404400,ヒイラギ,Osmanthus heterophyllus,species,research,34.7584491693,135.3494880037,https://www.inaturalist.org/observations/414617714
+414613947,2026-11-14,47754,ウラボシ目,Polypodiales,order,needs_id,34.7569038082,135.3519191949,https://www.inaturalist.org/observations/414613947
+414612666,2026-11-14,47124,双子葉植物綱,Magnoliopsida,class,needs_id,34.75841741,135.34986712,https://www.inaturalist.org/observations/414612666
+414613103,2026-11-14,48372,マゴケ綱,Bryopsida,class,needs_id,34.7582983027,135.3515748947,https://www.inaturalist.org/observations/414613103
+414612986,2026-11-14,164535,ノキシノブ,Lepisorus thunbergianus,species,research,34.7586555185,135.3512694302,https://www.inaturalist.org/observations/414612986
+414612879,2026-11-14,53104,ブタナ,Hypochaeris radicata,species,research,34.7589519668,135.3507733233,https://www.inaturalist.org/observations/414612879
+414610761,2026-11-14,76949,ビワ,Eriobotrya japonica,species,research,34.75982144,135.35118794,https://www.inaturalist.org/observations/414610761
+414610722,2026-11-14,1433113,ノコンギク（広義）,Aster microcephalus,species,needs_id,34.7564259856,135.3525649756,https://www.inaturalist.org/observations/414610722
+414609944,2026-11-14,55727,ツタバウンラン,Cymbalaria muralis,species,research,34.7568392521,135.3489305031,https://www.inaturalist.org/observations/414609944
+414609871,2026-11-14,127066,オニタビラコ,Youngia japonica,species,needs_id,34.7560526168,135.3498529251,https://www.inaturalist.org/observations/414609871
+414609038,2026-11-14,78451,ヒメツルソバ,Persicaria capitata,species,research,34.7572262668,135.3494796878,https://www.inaturalist.org/observations/414609038
+414608972,2026-11-14,78451,ヒメツルソバ,Persicaria capitata,species,research,34.7572922023,135.3493634131,https://www.inaturalist.org/observations/414608972
+414608908,2026-11-14,53720,センダン,Melia azedarach,species,needs_id,34.7572818923,135.3492918174,https://www.inaturalist.org/observations/414608908
+414608831,2026-11-14,48436,ホウライシダ属,Adiantum,genus,needs_id,34.757414749,135.3492790841,https://www.inaturalist.org/observations/414608831
+414608728,2026-11-14,61963,ムラサキカタバミ,Oxalis debilis,species,needs_id,34.7579573977,135.3491091707,https://www.inaturalist.org/observations/414608728
+414608398,2026-11-14,127010,ナンテン,Nandina domestica,species,research,34.7583921657,135.3493526954,https://www.inaturalist.org/observations/414608398
+414607609,2026-11-14,204237,ケノブドウ,Ampelopsis glandulosa,species,needs_id,34.7580700038,135.3507633002,https://www.inaturalist.org/observations/414607609
+414607256,2026-11-14,1421680,ツクシハギ,Lespedeza homoloba,species,needs_id,34.7582276663,135.3511250149,https://www.inaturalist.org/observations/414607256
+414597691,2026-11-14,142583,ノキシノブ属,Lepisorus,genus,needs_id,34.7602733319,135.35236656,https://www.inaturalist.org/observations/414597691
+414468790,2026-11-13,210990,クチナシ,Gardenia jasminoides,species,research,34.7569933166,135.3517124808,https://www.inaturalist.org/observations/414468790
+414468807,2026-11-13,429261,ヒサカキ,Eurya japonica,species,research,34.7570112351,135.3516209611,https://www.inaturalist.org/observations/414468807
+414468801,2026-11-13,76949,ビワ,Eriobotrya japonica,species,research,34.7571836151,135.3520435217,https://www.inaturalist.org/observations/414468801
+414262625,2026-11-12,158549,タラノキ,Aralia elata,species,needs_id,34.7581016352,135.3508477012,https://www.inaturalist.org/observations/414262625
+414262651,2026-11-12,452256,アカメガシワ,Mallotus japonicus,species,research,34.7581147745,135.3507999152,https://www.inaturalist.org/observations/414262651
+414262659,2026-11-12,142583,ノキシノブ属,Lepisorus,genus,needs_id,34.7593530262,135.3505263715,https://www.inaturalist.org/observations/414262659
+413941601,2026-11-10,122980,モウソウチク,Phyllostachys edulis,species,needs_id,34.7595440641,135.3494459168,https://www.inaturalist.org/observations/413941601
+413960285,2026-11-10,475356,ムクロジ,Sapindus mukorossi,species,research,34.7590784513,135.3495119902,https://www.inaturalist.org/observations/413960285
+413959028,2026-11-10,954750,ナカハラクロキ,Symplocos nakaharae,species,needs_id,34.7591991784,135.3496253985,https://www.inaturalist.org/observations/413959028
+413958044,2026-11-10,358537,スダジイ,Castanopsis sieboldii,species,research,34.7592437826,135.349386151,https://www.inaturalist.org/observations/413958044
+413549631,2026-11-05,164535,ノキシノブ,Lepisorus thunbergianus,species,needs_id,34.7585228512,135.3514483879,https://www.inaturalist.org/observations/413549631
+413549412,2026-11-05,367033,トラノオシダ,Asplenium incisum,species,needs_id,34.7610205955,135.3524166654,https://www.inaturalist.org/observations/413549412
+413551014,2026-11-03,63886,オオイヌタデ(広義),Persicaria lapathifolia,species,needs_id,34.7585481926,135.3499530564,https://www.inaturalist.org/observations/413551014
+413550816,2026-11-03,452353,ヨモギ,Artemisia princeps,species,needs_id,34.7574287558,135.3503647755,https://www.inaturalist.org/observations/413550816
+413550546,2026-11-03,165474,ススキ,Miscanthus sinensis,species,needs_id,34.7572921306,135.3503473411,https://www.inaturalist.org/observations/413550546
+413551616,2026-11-03,947140,ヤブマメ,Amphicarpaea edgeworthii,species,needs_id,34.760062,135.349725,https://www.inaturalist.org/observations/413551616
+413552008,2026-11-03,123005,チャノキ,Camellia sinensis,species,needs_id,34.7596290516,135.3495695005,https://www.inaturalist.org/observations/413552008
+412145207,2026-11-01,118845,アキノキリンソウ,Solidago virgaurea asiatica,subspecies,research,34.7582462987,135.3514483879,https://www.inaturalist.org/observations/412145207
+412163680,2026-11-01,460701,ムベ,Stauntonia hexaphylla,species,needs_id,34.7567445257,135.3513920616,https://www.inaturalist.org/observations/412163680
+414120768,2026-10-29,53168,カタバミ,Oxalis corniculata,species,needs_id,34.7594006924,135.3500523375,https://www.inaturalist.org/observations/414120768
+411503336,2026-10-28,158549,タラノキ,Aralia elata,species,research,34.7585719128,135.3506857788,https://www.inaturalist.org/observations/411503336
+411502623,2026-10-28,1591063,クスノキ,Camphora officinarum,species,research,34.7584382119,135.3508408183,https://www.inaturalist.org/observations/411502623
+411319467,2026-10-28,76949,ビワ,Eriobotrya japonica,species,research,34.7593313714,135.3501737405,https://www.inaturalist.org/observations/411319467
+411319459,2026-10-28,76204,エノキ,Celtis sinensis,species,needs_id,34.7593776508,135.3503267153,https://www.inaturalist.org/observations/411319459
+411306697,2026-10-28,130993,アレチヌスビトハギ,Desmodium paniculatum,species,research,34.7599155642,135.3511969653,https://www.inaturalist.org/observations/411306697
+411305153,2026-10-28,126735,ヤツデ,Fatsia japonica,species,research,34.7604265111,135.3516754206,https://www.inaturalist.org/observations/411305153
+411304725,2026-10-28,357816,イヌビワ(広義),Ficus erecta,species,research,34.760405734,135.3515822022,https://www.inaturalist.org/observations/411304725
+411304645,2026-10-28,210990,クチナシ,Gardenia jasminoides,species,research,34.7603739094,135.3515500651,https://www.inaturalist.org/observations/411304645
+411303779,2026-10-28,1591063,クスノキ,Camphora officinarum,species,needs_id,34.7602768091,135.3514265741,https://www.inaturalist.org/observations/411303779
+411303684,2026-10-28,429261,ヒサカキ,Eurya japonica,species,research,34.7585612076,135.3512041146,https://www.inaturalist.org/observations/411303684
+411303698,2026-10-28,367374,ミツバアケビ,Akebia trifoliata,species,research,34.7584793471,135.3513677334,https://www.inaturalist.org/observations/411303698
+411303631,2026-10-28,210990,クチナシ,Gardenia jasminoides,species,research,34.7585642595,135.3512750919,https://www.inaturalist.org/observations/411303631
+411305728,2026-10-28,47602,セイヨウタンポポ,Taraxacum officinale,species,needs_id,34.7598492095,135.3507648411,https://www.inaturalist.org/observations/411305728
+411303801,2026-10-28,47602,セイヨウタンポポ,Taraxacum officinale,species,needs_id,34.7597269714,135.3506227211,https://www.inaturalist.org/observations/411303801
+411490986,2026-10-28,47561,マツ属,Pinus,genus,needs_id,34.7590897314,135.351154683,https://www.inaturalist.org/observations/411490986
+411303359,2026-10-28,47561,マツ属,Pinus,genus,needs_id,34.7590594557,135.3512471635,https://www.inaturalist.org/observations/411303359
+411303225,2026-10-28,119139,ハギ属,Lespedeza,genus,needs_id,34.759001571,135.351068956,https://www.inaturalist.org/observations/411303225
+411303258,2026-10-28,1421680,ツクシハギ,Lespedeza homoloba,species,needs_id,34.7591651192,135.3511176345,https://www.inaturalist.org/observations/411303258
+411303142,2026-10-28,210990,クチナシ,Gardenia jasminoides,species,needs_id,34.7585604651,135.3512312923,https://www.inaturalist.org/observations/411303142
+411303136,2026-10-28,47124,双子葉植物綱,Magnoliopsida,class,needs_id,34.7583771937,135.3511109247,https://www.inaturalist.org/observations/411303136
+411301155,2026-10-28,76949,ビワ,Eriobotrya japonica,species,research,34.7592881697,135.3501305218,https://www.inaturalist.org/observations/411301155
+411303070,2026-10-28,76949,ビワ,Eriobotrya japonica,species,needs_id,34.7592593525,135.3499861923,https://www.inaturalist.org/observations/411303070
+411303081,2026-10-28,179306,シャリンバイ属,Rhaphiolepis,genus,needs_id,34.7592721235,135.3500169645,https://www.inaturalist.org/observations/411303081
+411289956,2026-10-28,1591063,クスノキ,Camphora officinarum,species,research,34.7577075481,135.350705239,https://www.inaturalist.org/observations/411289956
+411289614,2026-10-28,489559,アルンディナリア連,Arundinarieae,tribe,needs_id,34.7579874069,135.3507420094,https://www.inaturalist.org/observations/411289614
+411289278,2026-10-28,1553158,Campylolepides,Campylolepides,subsection,needs_id,34.7581156804,135.3514140453,https://www.inaturalist.org/observations/411289278
+411289134,2026-10-28,119139,ハギ属,Lespedeza,genus,needs_id,34.758585512,135.3514377816,https://www.inaturalist.org/observations/411289134
+411288800,2026-10-28,447226,キヅタ,Hedera rhombea,species,needs_id,34.7599980768,135.3510721799,https://www.inaturalist.org/observations/411288800
+411288108,2026-10-28,1553158,Campylolepides,Campylolepides,subsection,needs_id,34.7603302094,135.3515387119,https://www.inaturalist.org/observations/411288108
+411287520,2026-10-28,1433113,ノコンギク（広義）,Aster microcephalus,species,needs_id,34.7599070649,135.3511514126,https://www.inaturalist.org/observations/411287520
+411287539,2026-10-28,1433113,ノコンギク（広義）,Aster microcephalus,species,needs_id,34.7598572574,135.3512129038,https://www.inaturalist.org/observations/411287539
+411286788,2026-10-28,53168,カタバミ,Oxalis corniculata,species,needs_id,34.7595046322,135.3506567921,https://www.inaturalist.org/observations/411286788
+411287411,2026-10-28,55745,シロツメクサ,Trifolium repens,species,research,34.7594883777,135.3507698275,https://www.inaturalist.org/observations/411287411
+411286631,2026-10-28,47603,タンポポ属,Taraxacum,genus,needs_id,34.7595217946,135.3507883548,https://www.inaturalist.org/observations/411286631
+411285620,2026-10-28,52927,ツユクサ,Commelina communis,species,research,34.7571288052,135.3516076044,https://www.inaturalist.org/observations/411285620
+411954660,2026-10-27,76595,オニヤブソテツ,Cyrtomium falcatum,species,needs_id,34.7569924358,135.3513504873,https://www.inaturalist.org/observations/411954660
+411108930,2026-10-27,790553,セリ亜科,Apioideae,subfamily,needs_id,34.7594348318,135.3499139249,https://www.inaturalist.org/observations/411108930
+411108942,2026-10-27,126581,ヘクソカズラ,Paederia foetida,species,research,34.7594391249,135.3499324111,https://www.inaturalist.org/observations/411108942
+411109244,2026-10-27,52672,オシダ属,Dryopteris,genus,needs_id,34.7599075176,135.352104474,https://www.inaturalist.org/observations/411109244
+411953333,2026-10-27,83468,カキ,Diospyros kaki,species,needs_id,34.7579983924,135.351422907,https://www.inaturalist.org/observations/411953333
+411067695,2026-10-27,126735,ヤツデ,Fatsia japonica,species,research,34.7594728276,135.3494316305,https://www.inaturalist.org/observations/411067695
+410207362,2026-10-23,358537,スダジイ,Castanopsis sieboldii,species,research,34.7600888851,135.3521989825,https://www.inaturalist.org/observations/410207362
+410207354,2026-10-23,191183,アラカシ,Quercus glauca,species,research,34.7601487011,135.3524539555,https://www.inaturalist.org/observations/410207354
+410026401,2026-10-22,460193,ヘビイチゴ,Potentilla hebiichigo,species,needs_id,34.7593284649,135.3505697879,https://www.inaturalist.org/observations/410026401
+410025857,2026-10-22,158549,タラノキ,Aralia elata,species,needs_id,34.7584486005,135.3506593347,https://www.inaturalist.org/observations/410025857
+411951507,2026-10-22,116710,アシボソ(広義),Microstegium vimineum,species,needs_id,34.760479626,135.3527492593,https://www.inaturalist.org/observations/411951507
+409760024,2026-10-21,126735,ヤツデ,Fatsia japonica,species,research,34.7603148797,135.3530245159,https://www.inaturalist.org/observations/409760024
+409759989,2026-10-21,137722,ベニシダ,Dryopteris erythrosora,species,needs_id,34.760304026,135.3529948752,https://www.inaturalist.org/observations/409759989
+409757305,2026-10-21,76907,ヒメムカシヨモギ,Erigeron canadensis,species,needs_id,34.7599983569,135.351241174,https://www.inaturalist.org/observations/409757305
+409757260,2026-10-21,76204,エノキ,Celtis sinensis,species,research,34.7604067761,135.3510302907,https://www.inaturalist.org/observations/409757260
+408877858,2026-10-17,54903,シオン属,Aster,genus,needs_id,34.7596437269,135.3512679904,https://www.inaturalist.org/observations/408877858
+409876410,2026-10-17,162214,ナワシログミ,Elaeagnus pungens,species,needs_id,34.7610084761,135.3527720581,https://www.inaturalist.org/observations/409876410
+409876141,2026-10-17,1030051,チカラシバ,Cenchrus alopecuroides,species,needs_id,34.7605126792,135.3511446278,https://www.inaturalist.org/observations/409876141
+411942617,2026-10-17,452337,ナツハゼ,Vaccinium oldhamii,species,needs_id,34.7583322394,135.3515355597,https://www.inaturalist.org/observations/411942617
+409874977,2026-10-17,447036,イヌコウジュ,Mosla scabra,species,needs_id,34.7577130237,135.351102383,https://www.inaturalist.org/observations/409874977
+409869896,2026-10-15,79462,アキニレ,Ulmus parvifolia,species,needs_id,34.7577581979,135.3500737558,https://www.inaturalist.org/observations/409869896
+409869497,2026-10-15,1617172,メリケンカルカヤ,Anatherum virginicum,species,needs_id,34.7582176518,135.3495453606,https://www.inaturalist.org/observations/409869497
+409868499,2026-10-15,474975,タンキリマメ,Rhynchosia volubilis,species,needs_id,34.7583917368,135.3492161195,https://www.inaturalist.org/observations/409868499
+409867978,2026-10-15,191183,アラカシ,Quercus glauca,species,research,34.758399,135.349219,https://www.inaturalist.org/observations/409867978
+407771546,2026-10-11,787372,ササガヤ,Microstegium japonicum,species,needs_id,34.7602802046,135.3526473354,https://www.inaturalist.org/observations/407771546
+407769890,2026-10-11,165474,ススキ,Miscanthus sinensis,species,needs_id,34.7587090553,135.351314948,https://www.inaturalist.org/observations/407769890
+407519479,2026-10-11,452208,ナキリスゲ,Carex lenta,species,needs_id,34.7571764397,135.3511882137,https://www.inaturalist.org/observations/407519479
+407769286,2026-10-11,474181,イノコヅチ,Achyranthes bidentata,species,needs_id,34.757101516,135.3513437818,https://www.inaturalist.org/observations/407769286
+407768802,2026-10-11,478521,トダシバ,Arundinella hirta,species,needs_id,34.7570932524,135.351352499,https://www.inaturalist.org/observations/407768802
+407514819,2026-10-11,50203,コセンダングサ(広義),Bidens pilosa,species,needs_id,34.7572370397,135.3525252949,https://www.inaturalist.org/observations/407514819
+407496735,2026-10-11,79148,セイタカアワダチソウ,Solidago altissima,species,research,34.757156607,135.3525239538,https://www.inaturalist.org/observations/407496735
+406950030,2026-10-09,78297,ハナカタバミ,Oxalis bowiei,species,research,34.7600959614,135.3513059887,https://www.inaturalist.org/observations/406950030
+406946431,2026-10-09,143803,イヌタデ,Persicaria longiseta,species,research,34.7593764481,135.35191558,https://www.inaturalist.org/observations/406946431
+407238080,2026-10-08,637129,センダイスゲ,Carex sendaica,species,needs_id,34.7588644087,135.3500992368,https://www.inaturalist.org/observations/407238080
+406259297,2026-10-06,204237,ケノブドウ,Ampelopsis glandulosa,species,needs_id,34.7598658705,135.3531832287,https://www.inaturalist.org/observations/406259297
+407190478,2026-10-06,169540,ハゼラン,Talinum paniculatum,species,needs_id,34.7587343966,135.3508355032,https://www.inaturalist.org/observations/407190478
+406691436,2026-10-06,164985,カニクサ,Lygodium japonicum,species,research,34.7584820845,135.3514819156,https://www.inaturalist.org/observations/406691436
+407187385,2026-10-06,162769,チチコグサ,Euchiton japonicus,species,needs_id,34.7600984111,135.3510862897,https://www.inaturalist.org/observations/407187385
+407187711,2026-10-06,1421680,ツクシハギ,Lespedeza homoloba,species,needs_id,34.7571334688,135.3519285034,https://www.inaturalist.org/observations/407187711
+406491013,2026-10-06,369730,チヂミザサ,Oplismenus undulatifolius,species,research,34.7602923241,135.3525936912,https://www.inaturalist.org/observations/406491013
+406490364,2026-10-06,489795,アイダクグ,Cyperus brevifolius,species,research,34.7603793645,135.3526982973,https://www.inaturalist.org/observations/406490364
+406524319,2026-10-03,1433114,ノコンギク,Aster microcephalus ovatus,variety,research,34.7612277275,135.3501595865,https://www.inaturalist.org/observations/406524319
+406525859,2026-10-03,161921,アキメヒシバ,Digitaria violascens,species,needs_id,34.7602835099,135.3506584774,https://www.inaturalist.org/observations/406525859
+406525312,2026-10-03,76790,オヒシバ,Eleusine indica,species,needs_id,34.7597678766,135.3508703719,https://www.inaturalist.org/observations/406525312
+406690813,2026-10-03,559395,ヤブツルアズキ,Vigna angularis nipponensis,variety,needs_id,34.7588126242,135.3497948061,https://www.inaturalist.org/observations/406690813
+406685295,2026-10-03,58127,シロザ,Chenopodium album,species,needs_id,34.7587366002,135.3496861766,https://www.inaturalist.org/observations/406685295
+406684224,2026-10-03,51712,アメリカセンダングサ,Bidens frondosa,species,needs_id,34.7587255822,135.3496928821,https://www.inaturalist.org/observations/406684224
+407237261,2026-10-03,63886,オオイヌタデ(広義),Persicaria lapathifolia,species,research,34.758584552,135.3497693251,https://www.inaturalist.org/observations/407237261
+406491550,2026-10-03,51636,クワクサ,Fatoua villosa,species,needs_id,34.7594219156,135.3500080417,https://www.inaturalist.org/observations/406491550
+406317820,2026-10-03,78297,ハナカタバミ,Oxalis bowiei,species,research,34.7582903709,135.3493140201,https://www.inaturalist.org/observations/406317820
+406319898,2026-10-03,161745,ケブカアレチヌスビトハギ,Desmodium perplexum,species,needs_id,34.7582115919,135.3496365558,https://www.inaturalist.org/observations/406319898
+406318962,2026-10-03,372291,ソヨゴ,Ilex pedunculosa,species,needs_id,34.758317916,135.3495332907,https://www.inaturalist.org/observations/406318962
+406061827,2026-10-03,372667,ノブドウ,Ampelopsis glandulosa heterophylla,variety,needs_id,34.7577339581,135.350082473,https://www.inaturalist.org/observations/406061827
+406059863,2026-10-03,158549,タラノキ,Aralia elata,species,needs_id,34.7576204715,135.3501448344,https://www.inaturalist.org/observations/406059863
+406059548,2026-10-03,161745,ケブカアレチヌスビトハギ,Desmodium perplexum,species,needs_id,34.7575119428,135.350275592,https://www.inaturalist.org/observations/406059548
+406315721,2026-10-03,359972,コナラ,Quercus serrata,species,research,34.7573912941,135.3502454172,https://www.inaturalist.org/observations/406315721
+406058904,2026-10-03,474363,ツルボ,Barnardia japonica,species,needs_id,34.7573362033,135.350383551,https://www.inaturalist.org/observations/406058904
+406058716,2026-10-03,50333,ランタナ,Lantana camara,species,needs_id,34.7573791741,135.3504311602,https://www.inaturalist.org/observations/406058716
+405769613,2026-09-29,369730,チヂミザサ,Oplismenus undulatifolius,species,needs_id,34.756748933,135.3520693193,https://www.inaturalist.org/observations/405769613
+405769108,2026-09-29,166071,ヌカキビ,Panicum bisulcatum,species,needs_id,34.7567335075,135.3520585905,https://www.inaturalist.org/observations/405769108
+402962133,2026-09-24,164975,ヒガンバナ,Lycoris radiata,species,research,34.7608383528,135.3522421447,https://www.inaturalist.org/observations/402962133
+402962096,2026-09-24,164975,ヒガンバナ,Lycoris radiata,species,research,34.7600757966,135.3510524519,https://www.inaturalist.org/observations/402962096
+403464544,2026-09-24,369648,ネズミノオ,Sporobolus fertilis,species,needs_id,34.7606746399,135.3511077474,https://www.inaturalist.org/observations/403464544
+403223295,2026-09-24,474363,ツルボ,Barnardia japonica,species,research,34.7605831927,135.3511533449,https://www.inaturalist.org/observations/403223295
+403463369,2026-09-24,161921,アキメヒシバ,Digitaria violascens,species,research,34.7597866069,135.3510192345,https://www.inaturalist.org/observations/403463369
+403462162,2026-09-24,1495906,ヌマガヤ,Moliniopsis japonica,species,needs_id,34.7574805411,135.3513786505,https://www.inaturalist.org/observations/403462162
+403461761,2026-09-24,427509,コメヒシバ,Digitaria radicosa,species,needs_id,34.7573549342,135.3512552689,https://www.inaturalist.org/observations/403461761
+403460794,2026-09-24,604465,スズメノヒエ,Paspalum thunbergii,species,needs_id,34.7574144322,135.3512338112,https://www.inaturalist.org/observations/403460794
+403460287,2026-09-24,141162,テンツキ,Fimbristylis dichotoma,species,needs_id,34.7574166359,135.3512297879,https://www.inaturalist.org/observations/403460287
+403459857,2026-09-24,181898,コツブキンエノコロ,Setaria pumila pallidefusca,subspecies,needs_id,34.7573957014,135.3512391756,https://www.inaturalist.org/observations/403459857
+403459431,2026-09-24,1422825,ザクロソウ,Trigastrotheca stricta,species,needs_id,34.7574893556,135.3507362614,https://www.inaturalist.org/observations/403459431
+403459023,2026-09-24,852222,ウリクサ,Torenia crustacea,species,needs_id,34.7575157992,135.3506316553,https://www.inaturalist.org/observations/403459023
+403458567,2026-09-24,76589,コゴメガヤツリ,Cyperus iria,species,needs_id,34.7574959665,135.3506571363,https://www.inaturalist.org/observations/403458567
+403231169,2026-09-24,143558,ヤハズソウ,Kummerowia striata,species,needs_id,34.7584831863,135.3504519473,https://www.inaturalist.org/observations/403231169
+403230710,2026-09-24,1555288,ハイメドハギ,Lespedeza cuneata serpens,variety,needs_id,34.7585652705,135.350480781,https://www.inaturalist.org/observations/403230710
+402645831,2026-09-23,164975,ヒガンバナ,Lycoris radiata,species,research,34.7589459409,135.350667392,https://www.inaturalist.org/observations/402645831
+402623029,2026-09-23,357816,イヌビワ(広義),Ficus erecta,species,needs_id,34.7581667542,135.350327436,https://www.inaturalist.org/observations/402623029
+402622989,2026-09-23,52927,ツユクサ,Commelina communis,species,research,34.7571063976,135.351284837,https://www.inaturalist.org/observations/402622989
+402622973,2026-09-23,130993,アレチヌスビトハギ,Desmodium paniculatum,species,needs_id,34.7573480054,135.3511570755,https://www.inaturalist.org/observations/402622973
+402622955,2026-09-23,53168,カタバミ,Oxalis corniculata,species,research,34.7570505643,135.3513459863,https://www.inaturalist.org/observations/402622955
+402621184,2026-09-23,164975,ヒガンバナ,Lycoris radiata,species,research,34.7568541769,135.3518702297,https://www.inaturalist.org/observations/402621184
+402986340,2026-09-22,130993,アレチヌスビトハギ,Desmodium paniculatum,species,research,34.7609247417,135.3523053537,https://www.inaturalist.org/observations/402986340
+402985405,2026-09-22,223938,ヤブラン,Liriope muscari,species,needs_id,34.7592357131,135.3513920616,https://www.inaturalist.org/observations/402985405
+402984749,2026-09-22,474454,ネコハギ,Lespedeza pilosa,species,research,34.7582187536,135.3515892039,https://www.inaturalist.org/observations/402984749
+403224653,2026-09-22,474363,ツルボ,Barnardia japonica,species,research,34.758534971,135.3511064063,https://www.inaturalist.org/observations/403224653
+402095547,2026-09-21,164975,ヒガンバナ,Lycoris radiata,species,research,34.7592525736,135.3503072735,https://www.inaturalist.org/observations/402095547
+401758434,2026-09-17,130993,アレチヌスビトハギ,Desmodium paniculatum,species,needs_id,34.7574144322,135.3508127044,https://www.inaturalist.org/observations/401758434
+401774920,2026-09-17,135262,マメアサガオ,Ipomoea lacunosa,species,needs_id,34.7604939491,135.3527465771,https://www.inaturalist.org/observations/401774920
+401758960,2026-09-17,157889,エノキグサ,Acalypha australis,species,needs_id,34.7609159276,135.3512445401,https://www.inaturalist.org/observations/401758960
+401769825,2026-09-17,78356,タチスズメノヒエ,Paspalum urvillei,species,needs_id,34.7608762639,135.3508931707,https://www.inaturalist.org/observations/401769825
+401785788,2026-09-17,557278,ヤブマオ,Boehmeria japonica,species,needs_id,34.7577141255,135.3510970186,https://www.inaturalist.org/observations/401785788
+401774233,2026-09-17,52927,ツユクサ,Commelina communis,species,research,34.7568480971,135.3517112444,https://www.inaturalist.org/observations/401774233
+401773668,2026-09-17,79067,アキノエノコログサ,Setaria faberi,species,research,34.756321424,135.3525816212,https://www.inaturalist.org/observations/401773668
+400353278,2026-09-15,52927,ツユクサ,Commelina communis,species,research,34.7599587965,135.3530994444,https://www.inaturalist.org/observations/400353278
+401771438,2026-09-12,168278,ヌメリグサ,Sacciolepis indica,species,needs_id,34.7571720325,135.3514953266,https://www.inaturalist.org/observations/401771438
+398103344,2026-09-02,416172,キツネノマゴ,Rostellularia procumbens,species,needs_id,34.7565087349,135.3524609218,https://www.inaturalist.org/observations/398103344
+398102273,2026-09-02,76907,ヒメムカシヨモギ,Erigeron canadensis,species,needs_id,34.7563555808,135.35260442,https://www.inaturalist.org/observations/398102273
+398101304,2026-09-02,166757,ナガエコミカンソウ,Phyllanthus tenellus,species,needs_id,34.7596290516,135.3522785316,https://www.inaturalist.org/observations/398101304
+398100932,2026-09-02,914922,イタドリ,Reynoutria japonica,species,research,34.7591872343,135.3517005156,https://www.inaturalist.org/observations/398100932
+398109201,2026-09-02,64549,ワレモコウ,Sanguisorba officinalis,species,needs_id,34.7577295509,135.3510997008,https://www.inaturalist.org/observations/398109201
+396367166,2026-08-29,130888,ダンドボロギク,Erechtites hieraciifolius,species,needs_id,34.7564916794,135.3523808929,https://www.inaturalist.org/observations/396367166
+395172219,2026-08-27,200052,オオニシキソウ,Euphorbia nutans,species,research,34.7604267408,135.3527640115,https://www.inaturalist.org/observations/395172219
+392907652,2026-08-18,58893,コニシキソウ,Euphorbia maculata,species,needs_id,34.7588236422,135.3514631401,https://www.inaturalist.org/observations/392907652
+392886699,2026-08-09,161690,シケシダ,Deparia japonica,species,needs_id,34.7576788675,135.3510279517,https://www.inaturalist.org/observations/392886699
+392886298,2026-08-09,143803,イヌタデ,Persicaria longiseta,species,research,34.7566927399,135.3519901942,https://www.inaturalist.org/observations/392886298
+392885622,2026-08-09,76943,オオアレチノギク,Erigeron sumatrensis,species,needs_id,34.7563566826,135.3525990556,https://www.inaturalist.org/observations/392885622
+389271713,2026-08-05,67539,クサギ,Clerodendrum trichotomum,species,research,34.7599055995,135.3500026773,https://www.inaturalist.org/observations/389271713
+389272013,2026-08-03,129783,ソテツ,Cycas revoluta,species,research,34.7605027633,135.3527438949,https://www.inaturalist.org/observations/389272013
+394119531,2026-08-03,702578,ヤマイ,Fimbristylis tristachya subbispicata,variety,needs_id,34.7574651157,135.3513478051,https://www.inaturalist.org/observations/394119531
+389271271,2026-08-03,357816,イヌビワ(広義),Ficus erecta,species,needs_id,34.7565616226,135.3523972194,https://www.inaturalist.org/observations/389271271
+389032978,2026-07-27,160499,コアカザ,Chenopodium ficifolium,species,needs_id,34.7587090553,135.3497022699,https://www.inaturalist.org/observations/389032978
+385625963,2026-07-27,76657,メヒシバ,Digitaria ciliaris,species,research,34.7564349125,135.3526272188,https://www.inaturalist.org/observations/385625963
+384454063,2026-07-23,240469,イヌビエ,Echinochloa crus-galli crus-galli,subspecies,needs_id,34.7583849997,135.3492078493,https://www.inaturalist.org/observations/384454063
+384795187,2026-07-23,437264,サクラバハンノキ,Alnus trabeculosa,species,needs_id,34.7591156178,135.3492409299,https://www.inaturalist.org/observations/384795187
+384793314,2026-07-21,57278,ニワウルシ,Ailanthus altissima,species,needs_id,34.7587619416,135.3496767889,https://www.inaturalist.org/observations/384793314
+384790662,2026-07-21,447069,ハルタデ,Persicaria extremiorientalis,species,needs_id,34.7587090553,135.3496928821,https://www.inaturalist.org/observations/384790662
+383606178,2026-07-21,341841,ホシダ,Christella acuminata,species,needs_id,34.757705311,135.3510634909,https://www.inaturalist.org/observations/383606178
+383482570,2026-07-21,142583,ノキシノブ属,Lepisorus,genus,needs_id,34.75938723,135.35026789,https://www.inaturalist.org/observations/383482570
+383484369,2026-07-21,126549,サザンカ,Camellia sasanqua,species,needs_id,34.7589164545,135.3497960305,https://www.inaturalist.org/observations/383484369
+383484249,2026-07-21,126549,サザンカ,Camellia sasanqua,species,needs_id,34.7590212152,135.3498474789,https://www.inaturalist.org/observations/383484249
+383484352,2026-07-21,56206,アオキ,Aucuba japonica,species,needs_id,34.7589754504,135.3497014626,https://www.inaturalist.org/observations/383484352
+383484222,2026-07-21,126549,サザンカ,Camellia sasanqua,species,needs_id,34.7589864193,135.3498416056,https://www.inaturalist.org/observations/383484222
+383481957,2026-07-21,142583,ノキシノブ属,Lepisorus,genus,needs_id,34.75940661,135.35037906,https://www.inaturalist.org/observations/383481957
+383483715,2026-07-21,162769,チチコグサ,Euchiton japonicus,species,needs_id,34.7592739,135.350547,https://www.inaturalist.org/observations/383483715
+383484245,2026-07-21,56206,アオキ,Aucuba japonica,species,needs_id,34.7589546634,135.3498560891,https://www.inaturalist.org/observations/383484245
+383483698,2026-07-21,51900,ブタナ属,Hypochaeris,genus,needs_id,34.7593067447,135.3508457635,https://www.inaturalist.org/observations/383483698
+383480890,2026-07-21,53104,ブタナ,Hypochaeris radicata,species,research,34.75933752,135.35102612,https://www.inaturalist.org/observations/383480890
+383483680,2026-07-21,78451,ヒメツルソバ,Persicaria capitata,species,research,34.7593420744,135.3505846672,https://www.inaturalist.org/observations/383483680
+383485050,2026-07-21,77740,トウネズミモチ,Ligustrum lucidum,species,needs_id,34.7592163287,135.3496448503,https://www.inaturalist.org/observations/383485050
+383480881,2026-07-21,76897,ヒメジョオン,Erigeron annuus,species,research,34.7590408,135.3502273,https://www.inaturalist.org/observations/383480881
+383484609,2026-07-21,157267,ヒサカキ属,Eurya,genus,needs_id,34.7591768987,135.3496973273,https://www.inaturalist.org/observations/383484609
+383480772,2026-07-21,55745,シロツメクサ,Trifolium repens,species,research,34.75932764,135.35029398,https://www.inaturalist.org/observations/383480772
+383480120,2026-07-21,77739,ネズミモチ,Ligustrum japonicum,species,needs_id,34.759292772,135.3500325426,https://www.inaturalist.org/observations/383480120
+383483635,2026-07-21,452256,アカメガシワ,Mallotus japonicus,species,research,34.759619,135.3508917,https://www.inaturalist.org/observations/383483635
+383480100,2026-07-21,76897,ヒメジョオン,Erigeron annuus,species,needs_id,34.75927991,135.35044166,https://www.inaturalist.org/observations/383480100
+383483601,2026-07-21,79070,エノコログサ,Setaria viridis,species,needs_id,34.7597973,135.350721,https://www.inaturalist.org/observations/383483601
+383484309,2026-07-21,452256,アカメガシワ,Mallotus japonicus,species,research,34.7591478111,135.3497199621,https://www.inaturalist.org/observations/383484309
+383485036,2026-07-21,452256,アカメガシワ,Mallotus japonicus,species,research,34.7591799006,135.349722073,https://www.inaturalist.org/observations/383485036
+383479665,2026-07-21,452256,アカメガシワ,Mallotus japonicus,species,research,34.7590039606,135.3500636991,https://www.inaturalist.org/observations/383479665
+383483574,2026-07-21,60304,スズメノヒエ属,Paspalum,genus,needs_id,34.7592927469,135.3502936475,https://www.inaturalist.org/observations/383483574
+383483546,2026-07-21,76897,ヒメジョオン,Erigeron annuus,species,research,34.7592352889,135.350318877,https://www.inaturalist.org/observations/383483546
+383483524,2026-07-21,55745,シロツメクサ,Trifolium repens,species,research,34.7592200758,135.3503534943,https://www.inaturalist.org/observations/383483524
+383484570,2026-07-21,76897,ヒメジョオン,Erigeron annuus,species,research,34.7593278671,135.3504199629,https://www.inaturalist.org/observations/383484570
+383605129,2026-07-20,914942,ミズヒキ,Persicaria filiformis,species,research,34.7603286827,135.3524984728,https://www.inaturalist.org/observations/383605129
+389270810,2026-07-20,204301,カヤツリグサ,Cyperus microiria,species,needs_id,34.7564470326,135.3526996384,https://www.inaturalist.org/observations/389270810
+383871692,2026-07-16,319891,コヤブラン,Liriope spicata,species,needs_id,34.7598494085,135.3511748026,https://www.inaturalist.org/observations/383871692
+383872019,2026-07-14,126581,ヘクソカズラ,Paederia foetida,species,research,34.7572469561,135.3504465829,https://www.inaturalist.org/observations/383872019
+380655583,2026-07-12,508435,ヒメヤブラン,Liriope minor,species,research,34.7584964079,135.3511546861,https://www.inaturalist.org/observations/380655583
+380653846,2026-07-12,473502,ノギラン,Metanarthecium luteoviride,species,needs_id,34.7575576681,135.3513706039,https://www.inaturalist.org/observations/380653846
+380660452,2026-07-12,50333,ランタナ,Lantana camara,species,needs_id,34.7563699045,135.3529624949,https://www.inaturalist.org/observations/380660452
+380652688,2026-07-12,79070,エノコログサ,Setaria viridis,species,needs_id,34.756424996,135.3526567231,https://www.inaturalist.org/observations/380652688
+385244266,2026-07-02,77740,トウネズミモチ,Ligustrum lucidum,species,needs_id,34.7601402787,135.3512445401,https://www.inaturalist.org/observations/385244266
+377091356,2026-06-30,1497785,Cephaleuros japonicus,Cephaleuros japonicus,species,needs_id,34.7603066472,135.3515355597,https://www.inaturalist.org/observations/377091356
+376708752,2026-06-29,76923,ペラペラヨメナ,Erigeron karvinskianus,species,needs_id,34.761244997,135.3525744229,https://www.inaturalist.org/observations/376708752
+376098548,2026-06-28,923031,ネジバナ,Spiranthes australis,species,research,34.7592645171,135.3501591497,https://www.inaturalist.org/observations/376098548
+374548009,2026-06-23,923031,ネジバナ,Spiranthes australis,species,research,34.7591260983,135.3500964095,https://www.inaturalist.org/observations/374548009
+373558162,2026-06-19,57215,アレチギシギシ,Rumex conglomeratus,species,research,34.760396442,135.3527023207,https://www.inaturalist.org/observations/373558162
+373548845,2026-06-19,1398908,コハシゴシダ,Amauropelta angustifrons,species,needs_id,34.7601799428,135.3528599004,https://www.inaturalist.org/observations/373548845
+372764774,2026-06-18,128781,ホタルブクロ(広義),Campanula punctata,species,research,34.7598544034,135.3512581931,https://www.inaturalist.org/observations/372764774
+373508442,2026-06-14,76942,ヘラバヒメジョオン,Erigeron strigosus,species,needs_id,34.7574138813,135.3503687988,https://www.inaturalist.org/observations/373508442
+371944926,2026-06-14,452256,アカメガシワ,Mallotus japonicus,species,research,34.7577179818,135.3501012485,https://www.inaturalist.org/observations/371944926
+371895805,2026-06-14,867695,ミドリヒメワラビ,Macrothelypteris viridifrons,species,needs_id,34.7567599512,135.351680399,https://www.inaturalist.org/observations/371895805
+372238334,2026-06-12,69930,クサイ,Juncus tenuis,species,needs_id,34.760337497,135.352629901,https://www.inaturalist.org/observations/372238334
+368577772,2026-06-05,471197,カキラン,Epipactis thunbergii,species,research,34.7575488831,135.351339637,https://www.inaturalist.org/observations/368577772
+368519545,2026-06-04,357436,ハハコグサ,Pseudognaphalium affine,species,needs_id,34.7574769784,135.3506161827,https://www.inaturalist.org/observations/368519545
+368517953,2026-06-04,48599,ヨウシュヤマゴボウ,Phytolacca americana,species,research,34.7571571639,135.3515629349,https://www.inaturalist.org/observations/368517953
+369582942,2026-05-31,981998,ヤブニッケイ,Cinnamomum yabunikkei,species,needs_id,34.7608200736,135.3525822918,https://www.inaturalist.org/observations/369582942
+370238545,2026-05-31,61963,ムラサキカタバミ,Oxalis debilis,species,research,34.7562986157,135.3527752034,https://www.inaturalist.org/observations/370238545
+366596195,2026-05-28,1321290,ハリガネワラビ,Coryphopteris japonica,species,needs_id,34.7602010161,135.3527790401,https://www.inaturalist.org/observations/366596195
+370826097,2026-05-26,1538929,カニツリグサ,Sibirotrisetum bifidum,species,needs_id,34.7611391264,135.3528506934,https://www.inaturalist.org/observations/370826097
+366564558,2026-05-25,77739,ネズミモチ,Ligustrum japonicum,species,needs_id,34.7570860906,135.3515804867,https://www.inaturalist.org/observations/366564558
+366563882,2026-05-21,428738,ネジキ,Lyonia ovalifolia elliptica,variety,needs_id,34.7573152688,135.3513813327,https://www.inaturalist.org/observations/366563882
+363269723,2026-05-19,491193,ヒメユズリハ,Daphniphyllum teijsmannii,species,needs_id,34.7603969929,135.3526486765,https://www.inaturalist.org/observations/363269723
+362902561,2026-05-19,157642,ドクダミ,Houttuynia cordata,species,research,34.760260676,135.3525080216,https://www.inaturalist.org/observations/362902561
+362902525,2026-05-19,61963,ムラサキカタバミ,Oxalis debilis,species,research,34.7603329703,135.3524867743,https://www.inaturalist.org/observations/362902525
+362994734,2026-05-17,78592,トベラ,Pittosporum tobira,species,needs_id,34.7608509232,135.3526775102,https://www.inaturalist.org/observations/362994734
+386163685,2026-05-08,55745,シロツメクサ,Trifolium repens,species,research,34.75927,135.3503116667,https://www.inaturalist.org/observations/386163685
+397736240,2026-05-08,84772,オッタチカタバミ,Oxalis dillenii,species,research,34.7571403204,135.3515436264,https://www.inaturalist.org/observations/397736240
+361147346,2026-05-08,60957,ウスベニチチコグサ,Gamochaeta purpurea,species,needs_id,34.7573179669,135.3513485938,https://www.inaturalist.org/observations/361147346
+361148110,2026-05-08,166738,カナメモチ,Photinia glabra,species,needs_id,34.7572216143,135.3514537524,https://www.inaturalist.org/observations/361148110
+358840502,2026-05-06,349229,テイカカズラ,Trachelospermum asiaticum,species,needs_id,34.7570862458,135.3531183273,https://www.inaturalist.org/observations/358840502
+359465630,2026-05-06,474638,ヤマハゼ,Toxicodendron sylvestre,species,needs_id,34.7571376561,135.3519048169,https://www.inaturalist.org/observations/359465630
+371160061,2026-05-06,127066,オニタビラコ,Youngia japonica,species,needs_id,34.7572139016,135.3514604579,https://www.inaturalist.org/observations/371160061
+358803091,2026-05-06,78247,ユウゲショウ,Oenothera rosea,species,research,34.7572893266,135.3513164527,https://www.inaturalist.org/observations/358803091
+359465244,2026-05-06,55821,スイバ,Rumex acetosa,species,needs_id,34.7573097597,135.3513484757,https://www.inaturalist.org/observations/359465244
+358560037,2026-05-04,482149,ゲジゲジシダ,Phegopteris decursive-pinnata,species,needs_id,34.7602015306,135.3527379717,https://www.inaturalist.org/observations/358560037
+357400095,2026-05-02,53168,カタバミ,Oxalis corniculata,species,research,34.7592400553,135.3510721722,https://www.inaturalist.org/observations/357400095
+357903446,2026-05-02,77221,チチコグサモドキ,Gamochaeta pensylvanica,species,needs_id,34.7570606281,135.3512590896,https://www.inaturalist.org/observations/357903446
+357902580,2026-05-02,1036489,ニガナ,Ixeridium dentatum dentatum,subspecies,research,34.7570480298,135.3514900383,https://www.inaturalist.org/observations/357902580
+356766152,2026-04-30,413937,ハチク,Phyllostachys nigra henonis,variety,needs_id,34.7593483519,135.3494380085,https://www.inaturalist.org/observations/356766152
+356430022,2026-04-28,169795,オヤブジラミ,Torilis scabra,species,needs_id,34.7603474344,135.3525763043,https://www.inaturalist.org/observations/356430022
+353363722,2026-04-25,67820,ハルジオン,Erigeron philadelphicus,species,research,34.7598395348,135.351005029,https://www.inaturalist.org/observations/353363722
+353317348,2026-04-25,413937,ハチク,Phyllostachys nigra henonis,variety,needs_id,34.7594084918,135.3494866598,https://www.inaturalist.org/observations/353317348
+353529935,2026-04-22,884411,ヤブタビラコ,Lapsanastrum humile,species,research,34.7603100396,135.3525212192,https://www.inaturalist.org/observations/353529935
+353422166,2026-04-22,461556,ゼンマイ,Osmunda japonica,species,research,34.7601816558,135.3528337593,https://www.inaturalist.org/observations/353422166
+353330349,2026-04-22,53313,コメツブツメクサ,Trifolium dubium,species,research,34.7595272221,135.350609234,https://www.inaturalist.org/observations/353330349
+352710174,2026-04-22,452068,ムクノキ,Aphananthe aspera,species,needs_id,34.7598770679,135.3515284888,https://www.inaturalist.org/observations/352710174
+353420275,2026-04-22,359972,コナラ,Quercus serrata,species,research,34.7601520728,135.3515472071,https://www.inaturalist.org/observations/353420275
+351889869,2026-04-22,76949,ビワ,Eriobotrya japonica,species,research,34.7591521397,135.3501151472,https://www.inaturalist.org/observations/351889869
+351888729,2026-04-22,55745,シロツメクサ,Trifolium repens,species,research,34.7592028313,135.3500407744,https://www.inaturalist.org/observations/351888729
+351887655,2026-04-22,53324,ヤハズエンドウ(広義),Vicia sativa,species,needs_id,34.7591715931,135.3500626254,https://www.inaturalist.org/observations/351887655
+351888814,2026-04-22,53313,コメツブツメクサ,Trifolium dubium,species,research,34.7591586254,135.3500894366,https://www.inaturalist.org/observations/351888814
+353418232,2026-04-21,736511,モエギスゲ,Carex tristachya,species,needs_id,34.7582903292,135.3514519492,https://www.inaturalist.org/observations/353418232
+351384819,2026-04-19,169982,キュウリグサ,Trigonotis peduncularis,species,research,34.7593904474,135.3505998712,https://www.inaturalist.org/observations/351384819
+353322466,2026-04-19,470267,クロカワズスゲ,Carex arenicola,species,needs_id,34.757497431,135.351346585,https://www.inaturalist.org/observations/353322466
+353321369,2026-04-19,1461712,アオスゲ,Carex leucochlora leucochlora,variety,needs_id,34.7574293067,135.3510762314,https://www.inaturalist.org/observations/353321369
+393419158,2026-04-19,164205,イワニガナ,Ixeris stolonifera,species,research,34.7573656769,135.3510644968,https://www.inaturalist.org/observations/393419158
+353402128,2026-04-19,709151,ミゾイチゴツナギ,Poa acroleuca,species,needs_id,34.7571174847,135.3512102085,https://www.inaturalist.org/observations/353402128
+353400618,2026-04-19,702682,ノゲヌカスゲ,Carex mitrata aristata,variety,needs_id,34.7570261291,135.3513142741,https://www.inaturalist.org/observations/353400618
+351054740,2026-04-19,428735,モチツツジ,Rhododendron macrosepalum,species,research,34.7569298755,135.3518737386,https://www.inaturalist.org/observations/351054740
+357847175,2026-04-19,460193,ヘビイチゴ,Potentilla hebiichigo,species,research,34.7567839432,135.3517577879,https://www.inaturalist.org/observations/357847175
+350439688,2026-04-17,129038,フキ,Petasites japonicus,species,research,34.7603678347,135.3526269843,https://www.inaturalist.org/observations/350439688
+350179933,2026-04-16,122980,モウソウチク,Phyllostachys edulis,species,research,34.7592305166,135.3495128007,https://www.inaturalist.org/observations/350179933
+393418709,2026-04-14,904020,ニオイタチツボスミレ(広義),Viola obtusa,species,research,34.757809983,135.3518292616,https://www.inaturalist.org/observations/393418709
+385248492,2026-04-14,712996,ヤマヤブソテツ,Cyrtomium fortunei clivicola,variety,needs_id,34.7613852797,135.349818946,https://www.inaturalist.org/observations/385248492
+385256475,2026-04-14,137653,オクマワラビ,Dryopteris uniformis,species,needs_id,34.7613990518,135.3498759429,https://www.inaturalist.org/observations/385256475
+349971012,2026-04-14,1593175,イノデ,Polystichum polyblepharon,species,needs_id,34.7615460895,135.3499692933,https://www.inaturalist.org/observations/349971012
+349452075,2026-04-12,53326,ツルニチニチソウ,Vinca major,species,research,34.760174727,135.3528126123,https://www.inaturalist.org/observations/349452075
+349491826,2026-04-11,56129,フラサバソウ,Veronica hederifolia,species,research,34.7603632109,135.3499544524,https://www.inaturalist.org/observations/349491826
+349491493,2026-04-11,53294,ノゲシ,Sonchus oleraceus,species,research,34.7564221138,135.3523940514,https://www.inaturalist.org/observations/349491493
+349926152,2026-04-06,702682,ノゲヌカスゲ,Carex mitrata aristata,variety,needs_id,34.7598629172,135.3511755317,https://www.inaturalist.org/observations/349926152
+348234879,2026-04-06,126376,トキワハゼ,Mazus pumilus,species,research,34.757590341,135.3510773324,https://www.inaturalist.org/observations/348234879
+349924293,2026-04-06,1005385,ミミナグサ,Cerastium holosteoides,species,research,34.7570564136,135.3515620508,https://www.inaturalist.org/observations/349924293
+351054940,2026-04-06,428733,コバノミツバツツジ,Rhododendron reticulatum,species,research,34.7585134224,135.351412381,https://www.inaturalist.org/observations/351054940
+346944801,2026-04-03,122980,モウソウチク,Phyllostachys edulis,species,needs_id,34.7568166667,135.35208,https://www.inaturalist.org/observations/346944801
+346705961,2026-04-02,55851,ヒメオドリコソウ,Lamium purpureum,species,research,34.7603826654,135.3527356765,https://www.inaturalist.org/observations/346705961
+346705674,2026-04-02,452353,ヨモギ,Artemisia princeps,species,needs_id,34.760450681,135.3526525778,https://www.inaturalist.org/observations/346705674
+351673260,2026-03-30,55809,スノーフレーク,Leucojum aestivum,species,research,34.760460857,135.3510945993,https://www.inaturalist.org/observations/351673260
+346336196,2026-03-29,448020,クサイチゴ,Rubus hirsutus,species,research,34.7571935609,135.3512327604,https://www.inaturalist.org/observations/346336196
+349923576,2026-03-29,1461712,アオスゲ,Carex leucochlora leucochlora,variety,needs_id,34.7595582723,135.3512419587,https://www.inaturalist.org/observations/349923576
+346337364,2026-03-29,703939,イヌノフグリ,Veronica polita lilacina,subspecies,research,34.759541106,135.3511841091,https://www.inaturalist.org/observations/346337364
+346929255,2026-03-29,418692,ヒメウズ,Semiaquilegia adoxoides,species,needs_id,34.760306005,135.3526579055,https://www.inaturalist.org/observations/346929255
+346337304,2026-03-29,127156,サギゴケ,Mazus miquelii,species,research,34.7574635432,135.3511952079,https://www.inaturalist.org/observations/346337304
+346928681,2026-03-26,52808,スズメノカタビラ,Poa annua,species,needs_id,34.7563431221,135.3528056793,https://www.inaturalist.org/observations/346928681
+345022292,2026-03-25,55745,シロツメクサ,Trifolium repens,species,research,34.7574283333,135.35062,https://www.inaturalist.org/observations/345022292
+344853552,2026-03-24,55851,ヒメオドリコソウ,Lamium purpureum,species,research,34.7601503362,135.3518826572,https://www.inaturalist.org/observations/344853552
+344853542,2026-03-24,491262,ノジスミレ,Viola philippica,species,research,34.758688639,135.3506095266,https://www.inaturalist.org/observations/344853542
+349907048,2026-03-24,451240,スズメノヤリ,Luzula capitata,species,needs_id,34.7574526083,135.3512388011,https://www.inaturalist.org/observations/349907048
+345042437,2026-03-24,63916,ホウライシダ,Adiantum capillus-veneris,species,research,34.7576808995,135.3509960758,https://www.inaturalist.org/observations/345042437
+344882194,2026-03-24,55666,オオイヌノフグリ,Veronica persica,species,research,34.7572565864,135.3513563927,https://www.inaturalist.org/observations/344882194
+392020729,2026-03-23,158586,マンリョウ,Ardisia crenata,species,needs_id,34.756861319,135.3514859389,https://www.inaturalist.org/observations/392020729
+346979723,2026-03-21,79204,ミドリハコベ,Stellaria neglecta,species,needs_id,34.7569604907,135.3513902995,https://www.inaturalist.org/observations/346979723
+346922905,2026-03-14,55829,ミチタネツケバナ,Cardamine hirsuta,species,needs_id,34.7602901908,135.352593447,https://www.inaturalist.org/observations/346922905
+342380346,2026-03-11,135655,クロマツ,Pinus thunbergii,species,research,34.7591804483,135.3511740311,https://www.inaturalist.org/observations/342380346
+346924193,2026-03-08,316679,コバノチョウチンゴケ,Trachycystis microphylla,species,needs_id,34.7569832908,135.3515801529,https://www.inaturalist.org/observations/346924193
+346927512,2026-03-08,429261,ヒサカキ,Eurya japonica,species,needs_id,34.7570467931,135.3516462599,https://www.inaturalist.org/observations/346927512
+340880004,2026-03-02,52492,コシダ,Dicranopteris linearis,species,research,34.7573313423,135.3513799847,https://www.inaturalist.org/observations/340880004
+340879750,2026-03-02,122659,シラガゴケ属,Leucobryum,genus,needs_id,34.7578389476,135.3515017546,https://www.inaturalist.org/observations/340879750
+342057713,2026-03-01,53597,スイセン属,Narcissus,genus,needs_id,34.7605595199,135.3511570676,https://www.inaturalist.org/observations/342057713
+346921762,2026-03-01,545305,タネツケバナ,Cardamine occulta,species,needs_id,34.7572822143,135.3514206718,https://www.inaturalist.org/observations/346921762
+339674376,2026-02-22,129038,フキ,Petasites japonicus,species,research,34.760416,135.352624,https://www.inaturalist.org/observations/339674376
+339697320,2026-02-20,447226,キヅタ,Hedera rhombea,species,needs_id,34.7599466477,135.3511458601,https://www.inaturalist.org/observations/339697320
+342057718,2026-01-25,79141,イヌホオズキ,Solanum nigrum,species,research,34.7569315392,135.3519855121,https://www.inaturalist.org/observations/342057718
+336058656,2026-01-13,137722,ベニシダ,Dryopteris erythrosora,species,needs_id,34.7569847196,135.351722032,https://www.inaturalist.org/observations/336058656
+334033361,2025-12-29,429227,ハイゴケ,Hypnum plumaeforme,species,needs_id,34.7577084691,135.3514975549,https://www.inaturalist.org/observations/334033361
+333966304,2025-12-29,359300,モチノキ,Ilex integra,species,needs_id,34.7573181321,135.3514578667,https://www.inaturalist.org/observations/333966304
+333966639,2025-12-29,166738,カナメモチ,Photinia glabra,species,needs_id,34.7572241162,135.3514534401,https://www.inaturalist.org/observations/333966639
+334034111,2025-12-29,274701,チヂレゴケ,Ptychomitrium sinense,species,needs_id,34.757412,135.351087,https://www.inaturalist.org/observations/334034111
+337799375,2025-12-29,423765,マメヅタ,Lemmaphyllum microphyllum,species,research,34.7570660491,135.3512609003,https://www.inaturalist.org/observations/337799375
+337799904,2025-12-23,437818,トキワトラノオ,Asplenium pekinense,species,research,34.7579296479,135.3517793454,https://www.inaturalist.org/observations/337799904
+335483119,2025-12-23,79141,イヌホオズキ,Solanum nigrum,species,research,34.757093832,135.3515883636,https://www.inaturalist.org/observations/335483119
+331904559,2025-12-23,76949,ビワ,Eriobotrya japonica,species,research,34.7598618101,135.3512492322,https://www.inaturalist.org/observations/331904559
+331157831,2025-12-18,907151,コムチゴケ,Bazzania tridens,species,needs_id,34.7602075372,135.3528265632,https://www.inaturalist.org/observations/331157831
+331146519,2025-12-18,64323,シュロ,Trachycarpus fortunei,species,research,34.7601926987,135.3522937381,https://www.inaturalist.org/observations/331146519
+331146529,2025-12-18,122980,モウソウチク,Phyllostachys edulis,species,needs_id,34.7602059808,135.3526278521,https://www.inaturalist.org/observations/331146529
+331054879,2025-12-17,372165,ホソバオキナゴケ,Leucobryum juniperoideum,species,needs_id,34.76015,135.35272,https://www.inaturalist.org/observations/331054879
+331052032,2025-12-16,451937,サイゴクベニシダ,Dryopteris championii,species,needs_id,34.760078,135.352492,https://www.inaturalist.org/observations/331052032
+330934766,2025-12-16,359972,コナラ,Quercus serrata,species,research,34.7594365961,135.3494163049,https://www.inaturalist.org/observations/330934766
+330934963,2025-12-16,126735,ヤツデ,Fatsia japonica,species,research,34.7594735049,135.3494185282,https://www.inaturalist.org/observations/330934963
+330934968,2025-12-16,161570,ヤブソテツ,Cyrtomium fortunei,species,needs_id,34.7593606783,135.3496271739,https://www.inaturalist.org/observations/330934968
+330934952,2025-12-16,404400,ヒイラギ,Osmanthus heterophyllus,species,needs_id,34.7593564448,135.3496545117,https://www.inaturalist.org/observations/330934952
+330934948,2025-12-16,76949,ビワ,Eriobotrya japonica,species,needs_id,34.7593406351,135.3496800144,https://www.inaturalist.org/observations/330934948
+333900869,2025-12-10,47602,セイヨウタンポポ,Taraxacum officinale,species,research,34.7592290352,135.3513043162,https://www.inaturalist.org/observations/333900869
+329531726,2025-12-05,122980,モウソウチク,Phyllostachys edulis,species,research,34.7572709704,135.3521385283,https://www.inaturalist.org/observations/329531726
+329531837,2025-12-05,1467395,マダケ,Phyllostachys reticulata,species,needs_id,34.7578040018,135.3513044283,https://www.inaturalist.org/observations/329531837
+329531305,2025-12-05,158549,タラノキ,Aralia elata,species,needs_id,34.758113,135.350764,https://www.inaturalist.org/observations/329531305
+338558957,2025-12-02,451931,オオイタチシダ,Dryopteris pacifica,species,needs_id,34.7579816228,135.3518325366,https://www.inaturalist.org/observations/338558957
+331421068,2025-11-25,425184,センリョウ,Sarcandra glabra,species,research,34.7580077091,135.3518918197,https://www.inaturalist.org/observations/331421068
+335593791,2025-11-25,240471,カラアキグミ,Elaeagnus umbellata parvifolia,variety,needs_id,34.7579826678,135.3510417007,https://www.inaturalist.org/observations/335593791
+331421546,2025-11-22,461459,アマヅル,Vitis saccharifera,species,needs_id,34.757935,135.352012,https://www.inaturalist.org/observations/331421546
+331421712,2025-11-22,357433,サルトリイバラ,Smilax china,species,needs_id,34.758016,135.352003,https://www.inaturalist.org/observations/331421712
+337088921,2025-11-20,474975,タンキリマメ,Rhynchosia volubilis,species,needs_id,34.757562676,135.3502945614,https://www.inaturalist.org/observations/337088921
+331527476,2025-10-27,852222,ウリクサ,Torenia crustacea,species,research,34.756835,135.352199,https://www.inaturalist.org/observations/331527476
+342057808,2025-10-15,508760,ショウキズイセン,Lycoris aurea,species,research,34.7589946971,135.350730685,https://www.inaturalist.org/observations/342057808
+324981714,2025-10-01,164975,ヒガンバナ,Lycoris radiata,species,research,34.758975529,135.3507182095,https://www.inaturalist.org/observations/324981714
+331528099,2025-08-21,452114,ヤブミョウガ,Pollia japonica,species,research,34.756816,135.351566,https://www.inaturalist.org/observations/331528099
+328316375,2025-07-31,1527662,ヒナノシャクジョウ,Campylosiphon championii,species,research,34.7575510418,135.3513820115,https://www.inaturalist.org/observations/328316375
+335465715,2025-06-12,78340,キビ,Panicum miliaceum,species,needs_id,34.7571371098,135.3515936955,https://www.inaturalist.org/observations/335465715
+331634933,2025-05-27,426099,クロガネモチ,Ilex rotunda,species,needs_id,34.7597758356,135.3519677986,https://www.inaturalist.org/observations/331634933
+324981669,2025-05-02,413937,ハチク,Phyllostachys nigra henonis,variety,needs_id,34.7591646016,135.3497141203,https://www.inaturalist.org/observations/324981669
+331635506,2025-05-01,137722,ベニシダ,Dryopteris erythrosora,species,needs_id,34.7572061961,135.3514781123,https://www.inaturalist.org/observations/331635506
+334208998,2025-05-01,1269363,ツクバネウツギ,Diabelia spathulata,species,needs_id,34.7579260899,135.3517790424,https://www.inaturalist.org/observations/334208998
+324981508,2025-03-28,52724,スギナ,Equisetum arvense,species,research,34.7574692278,135.3513358041,https://www.inaturalist.org/observations/324981508
+324980978,2025-03-28,158549,タラノキ,Aralia elata,species,needs_id,34.7584462367,135.3507037156,https://www.inaturalist.org/observations/324980978
+324980916,2025-02-21,129038,フキ,Petasites japonicus,species,research,34.7604317649,135.3527132858,https://www.inaturalist.org/observations/324980916
+335954101,2024-10-31,77835,スイカズラ,Lonicera japonica,species,research,34.75855,135.3506,https://www.inaturalist.org/observations/335954101
+336766222,2024-10-15,701163,オオハナワラビ,Sceptridium japonicum,species,needs_id,34.7607359537,135.3516661126,https://www.inaturalist.org/observations/336766222
+331166952,2024-09-26,164975,ヒガンバナ,Lycoris radiata,species,research,34.7591972222,135.3503090023,https://www.inaturalist.org/observations/331166952
+332269005,2024-04-29,452283,キランソウ,Ajuga decumbens,species,needs_id,34.760192,135.352754,https://www.inaturalist.org/observations/332269005
+335466742,2023-11-23,1397380,フルノコゴケ,Acrolejeunea sandvicensis,species,needs_id,34.7582995141,135.3512862229,https://www.inaturalist.org/observations/335466742
+338193906,2023-11-03,415491,カゼクサ,Eragrostis ferruginea,species,needs_id,34.7602689288,135.3524841225,https://www.inaturalist.org/observations/338193906
+336768311,2023-10-26,1030051,チカラシバ,Cenchrus alopecuroides,species,research,34.7603144841,135.3527658276,https://www.inaturalist.org/observations/336768311
+335021315,2023-09-26,416172,キツネノマゴ,Rostellularia procumbens,species,research,34.7595116667,135.3518966667,https://www.inaturalist.org/observations/335021315
+338193480,2023-07-21,430824,リョウブ,Clethra barbinervis,species,research,34.7600493337,135.3525610975,https://www.inaturalist.org/observations/338193480
+335825745,2023-05-09,166738,カナメモチ,Photinia glabra,species,needs_id,34.7571416667,135.3514116667,https://www.inaturalist.org/observations/335825745
+335825828,2023-04-04,701907,カンサイタンポポ,Taraxacum japonicum,species,needs_id,34.7609116667,135.3508616667,https://www.inaturalist.org/observations/335825828
+335825819,2023-04-04,47602,セイヨウタンポポ,Taraxacum officinale,species,research,34.7609116667,135.350905,https://www.inaturalist.org/observations/335825819
+336775476,2023-01-31,701273,アリドオシ(広義),Damnacanthus indicus,species,needs_id,34.7582463816,135.3517558925,https://www.inaturalist.org/observations/336775476
+335028499,2022-11-30,357818,イヌビワ,Ficus erecta erecta,variety,needs_id,34.7601383333,135.3515333333,https://www.inaturalist.org/observations/335028499
+336931577,2022-07-05,160957,ベニバナボロギク,Crassocephalum crepidioides,species,needs_id,34.7568548613,135.3517047195,https://www.inaturalist.org/observations/336931577
+336931280,2022-07-05,51737,トマト,Solanum lycopersicum,species,research,34.7568269237,135.3515422955,https://www.inaturalist.org/observations/336931280
+336929898,2022-05-28,122786,クリ,Castanea crenata,species,research,34.7578071981,135.3509597073,https://www.inaturalist.org/observations/336929898
+335825838,2022-05-10,170285,ヒナギキョウ,Wahlenbergia marginata,species,needs_id,34.7589533333,135.3504633333,https://www.inaturalist.org/observations/335825838
+335028210,2022-04-19,122980,モウソウチク,Phyllostachys edulis,species,research,34.7572648269,135.3522990297,https://www.inaturalist.org/observations/335028210
+342027455,2021-10-29,492275,トウゴクシダ,Dryopteris nipponensis,species,needs_id,34.7598739371,135.3497046082,https://www.inaturalist.org/observations/342027455
+342047772,2021-08-16,60297,カリマタスズメノヒエ,Paspalum distichum,species,research,34.7598388936,135.3505846364,https://www.inaturalist.org/observations/342047772
+336776276,2021-05-07,1067888,シバスゲ,Carex nervata,species,needs_id,34.7607129107,135.3521700675,https://www.inaturalist.org/observations/336776276
+341678050,2021-05-07,164056,チガヤ,Imperata cylindrica,species,research,34.7594425469,135.3514909924,https://www.inaturalist.org/observations/341678050
+336929793,2021-05-07,705929,タチクラマゴケ,Selaginella nipponica,species,needs_id,34.7570506192,135.3514961965,https://www.inaturalist.org/observations/336929793
+341673293,2021-05-04,170451,シバ,Zoysia japonica,species,needs_id,34.758727743,135.3506835436,https://www.inaturalist.org/observations/341673293
+339558102,2021-03-14,281930,ノミハニワゴケ,Haplocladium angustifolium,species,needs_id,34.7604502769,135.3509884154,https://www.inaturalist.org/observations/339558102
+339557679,2021-01-18,1538179,ツクシウロコゴケ,Heteroscyphus planus,species,needs_id,34.75796353,135.3517462466,https://www.inaturalist.org/observations/339557679
+339427031,2020-11-19,165861,コヒロハハナヤスリ,Ophioglossum petiolatum,species,needs_id,34.7572980883,135.3513931896,https://www.inaturalist.org/observations/339427031
+339156037,2020-06-19,165630,ネズミノオゴケ,Myuroclada maximowiczii,species,research,34.7606689823,135.3511112004,https://www.inaturalist.org/observations/339156037
+339142322,2020-05-07,448644,オレハサワゴケ,Philonotis falcata,species,needs_id,34.759988,135.349746,https://www.inaturalist.org/observations/339142322
+339140520,2020-05-07,1030097,フタバネゼニゴケ,Marchantia paleacea diptera,subspecies,needs_id,34.761528,135.349942,https://www.inaturalist.org/observations/339140520
+339565184,2020-04-22,342596,カスミザクラ,Prunus leveilleana,species,needs_id,34.7571324472,135.3505496062,https://www.inaturalist.org/observations/339565184
+339137744,2020-03-29,1359709,Orthotrichum consobrinum,Orthotrichum consobrinum,species,needs_id,34.7608729255,135.3526917752,https://www.inaturalist.org/observations/339137744
+29964530,2019-07-21,54297,ミカン属,Citrus,genus,needs_id,34.7576444876,135.3494676949,https://www.inaturalist.org/observations/29964530
+339725035,2019-05-16,495558,タンナサワフタギ,Symplocos coreana,species,needs_id,34.7586632906,135.3492886528,https://www.inaturalist.org/observations/339725035
+340142738,2019-05-12,359224,マユミ,Euonymus hamiltonianus sieboldianus,variety,research,34.7615446536,135.3501540318,https://www.inaturalist.org/observations/340142738
+339723329,2019-05-07,437586,オオベニシダ,Dryopteris hondoensis,species,needs_id,34.7571648747,135.3511390959,https://www.inaturalist.org/observations/339723329
+340008857,2019-04-04,162151,ケゼニゴケ,Dumortiera hirsuta,species,research,34.7614391795,135.3500198452,https://www.inaturalist.org/observations/340008857
+340008703,2019-04-04,275067,オオバチョウチンゴケ,Plagiomnium vesicatum,species,research,34.7613672655,135.3498708901,https://www.inaturalist.org/observations/340008703
+340008159,2019-04-04,163830,アブラゴケ,Hookeria acutifolia,species,research,34.761409,135.350003,https://www.inaturalist.org/observations/340008159
+340437263,2019-03-29,163398,ケギボウシゴケ,Grimmia pilifera,species,needs_id,34.7574701319,135.3510568286,https://www.inaturalist.org/observations/340437263
+340437039,2019-03-29,163550,ヒジキゴケ,Hedwigia ciliata,species,research,34.7574158402,135.3510890945,https://www.inaturalist.org/observations/340437039
+347442141,2018-10-16,501659,アブラガヤ,Scirpus wichurae,species,needs_id,34.7592315378,135.3494367484,https://www.inaturalist.org/observations/347442141
+347439775,2018-09-17,60295,シマスズメノヒエ,Paspalum dilatatum,species,needs_id,34.759779871,135.3506380066,https://www.inaturalist.org/observations/347439775
+343106386,2018-09-01,76593,ハマスゲ,Cyperus rotundus,species,research,34.7605953638,135.3509460553,https://www.inaturalist.org/observations/343106386
+347245054,2018-08-12,166188,アメリカスズメノヒエ,Paspalum notatum,species,needs_id,34.7608537838,135.3508689686,https://www.inaturalist.org/observations/347245054
+347438098,2018-05-08,170451,シバ,Zoysia japonica,species,needs_id,34.7587596952,135.350669925,https://www.inaturalist.org/observations/347438098
+341083481,2018-04-13,707979,ヤマツツジ(広義),Rhododendron kaempferi,species,needs_id,34.7568226543,135.3508914993,https://www.inaturalist.org/observations/341083481
+347233500,2018-03-28,83158,コクラン,Liparis nervosa,species,research,34.7598101359,135.349713061,https://www.inaturalist.org/observations/347233500
+343110131,2017-08-16,76790,オヒシバ,Eleusine indica,species,research,34.7597607106,135.3506520017,https://www.inaturalist.org/observations/343110131
+342715319,2017-06-27,137722,ベニシダ,Dryopteris erythrosora,species,needs_id,34.7572230966,135.3512720452,https://www.inaturalist.org/observations/342715319
+343472941,2016-10-05,859239,ママコナ,Melampyrum roseum japonicum,variety,needs_id,34.7569230001,135.3508594624,https://www.inaturalist.org/observations/343472941
+343471718,2016-05-12,52694,ヌカススキ(広義),Aira caryophyllea,species,needs_id,34.7588181438,135.350481824,https://www.inaturalist.org/observations/343471718
+343474364,2016-03-31,204433,コスミレ,Viola japonica,species,needs_id,34.759962,135.349719,https://www.inaturalist.org/observations/343474364
+347153315,2015-06-24,274115,トラノハナヒゲ,Rhynchospora brownii,species,needs_id,34.756689,135.35056,https://www.inaturalist.org/observations/347153315
+346536610,2014-09-30,701166,フユノハナワラビ,Sceptridium ternatum,species,research,34.7585120368,135.3511714522,https://www.inaturalist.org/observations/346536610
+346535988,2014-07-02,415388,ノヤマトンボ,Platanthera minor,species,research,34.7579222589,135.3511689584,https://www.inaturalist.org/observations/346535988
+346331854,2012-06-26,409028,チゴザサ,Isachne globosa,species,needs_id,34.7575181307,135.3513341366,https://www.inaturalist.org/observations/346331854
