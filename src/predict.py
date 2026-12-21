@@ -11,7 +11,7 @@ from pathlib import Path
 
 from ultralytics import YOLO
 
-ROOT = Path(__file__).resolve().parent.parent    # プロジェクトのルート
+ROOT = Path(__file__).resolve().parent.parent  # プロジェクトのルート
 MODEL_PATH = ROOT / "runs" / "classify" / "plants" / "weights" / "best.pt"
 CLASSES_JSON = ROOT / "data" / "plants" / "classes.json"
 IMGSZ = 224  # train.py と同じ値にする

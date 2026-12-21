@@ -22,27 +22,27 @@ import shutil
 import time
 from collections import Counter
 from pathlib import Path
-
 import requests
 
 try:
     import truststore
+
     truststore.inject_into_ssl()
 except ImportError:
     pass
 
-ROOT = Path(__file__).resolve().parents[2]       # プロジェクトのルート（src/eval の2つ上）
-DATASET_DIR = ROOT / "data" / "plants"           # 学習・検証データ（build_dataset.py の出力）
-TEST_DIR = ROOT / "data" / "plants_test"         # テストデータの出力先
+ROOT = Path(__file__).resolve().parents[2]  # プロジェクトのルート（src/eval の2つ上）
+DATASET_DIR = ROOT / "data" / "plants"  # 学習・検証データ（build_dataset.py の出力）
+TEST_DIR = ROOT / "data" / "plants_test"  # テストデータの出力先
 
 API_URL = "https://api.inaturalist.org/v1/observations"
 HEADERS = {"User-Agent": "kobe-college-plant-classifier/1.0"}
 
-TEST_PER_CLASS = 30         # 1種あたりのテスト枚数
-MAX_PER_USER = 3            # 1人あたりの最大件数
-MAX_PAGES = 10              # 1種・1地域あたり最大何ページ (200件/ページ) まで探すか
+TEST_PER_CLASS = 30  # 1種あたりのテスト枚数
+MAX_PER_USER = 3  # 1人あたりの最大件数
+MAX_PAGES = 10  # 1種・1地域あたり最大何ページ (200件/ページ) まで探すか
 JAPAN_PLACE_ID = 6737
-LICENSES = ["cc0", "cc-by", "cc-by-nc"]          # build_dataset.py の ALLOWED_LICENSES と同じ
+LICENSES = ["cc0", "cc-by", "cc-by-nc"]  # build_dataset.py の ALLOWED_LICENSES と同じ
 
 session = requests.Session()
 session.headers.update(HEADERS)
@@ -71,7 +71,7 @@ def load_users_of(observation_ids):
     ids = sorted(observation_ids)
     users = set()
     for i in range(0, len(ids), 200):
-        chunk = ids[i:i + 200]
+        chunk = ids[i : i + 200]
         results = api_get({"id": ",".join(map(str, chunk)), "per_page": 200})
         users.update(obs["user"]["id"] for obs in results if obs.get("user"))
     return users
@@ -81,7 +81,7 @@ def collect_test_records(taxon_id, used_obs, used_photos, train_users):
     """未使用の観察を集める。学習データの撮影者でない人の写真を優先する。"""
     fresh, same_user = [], []
     per_user = Counter()
-    for place_id in (JAPAN_PLACE_ID, None):   # 日本 → 足りなければ世界
+    for place_id in (JAPAN_PLACE_ID, None):  # 日本 → 足りなければ世界
         for page in range(1, MAX_PAGES + 1):
             params = {
                 "taxon_id": taxon_id,
@@ -91,7 +91,7 @@ def collect_test_records(taxon_id, used_obs, used_photos, train_users):
                 "per_page": 200,
                 "page": page,
                 "order_by": "id",
-                "order": "asc",   # 学習データ（新しい順に取得）とは逆に、古い順に探す
+                "order": "asc",  # 学習データ（新しい順に取得）とは逆に、古い順に探す
             }
             if place_id:
                 params["place_id"] = place_id
@@ -101,23 +101,29 @@ def collect_test_records(taxon_id, used_obs, used_photos, train_users):
                 if obs["id"] in used_obs or per_user[user_id] >= MAX_PER_USER:
                     continue
                 photo = next(
-                    (p for p in obs.get("photos", [])
-                     if p.get("license_code") in LICENSES and p.get("url")
-                     and p["id"] not in used_photos),
+                    (
+                        p
+                        for p in obs.get("photos", [])
+                        if p.get("license_code") in LICENSES
+                        and p.get("url")
+                        and p["id"] not in used_photos
+                    ),
                     None,
                 )
                 if not photo:
                     continue
                 per_user[user_id] += 1
                 is_same = user_id in train_users
-                (same_user if is_same else fresh).append({
-                    "photo_id": photo["id"],
-                    "url": photo["url"].replace("/square.", "/medium."),
-                    "license": photo["license_code"],
-                    "attribution": photo.get("attribution", ""),
-                    "observation_url": f"https://www.inaturalist.org/observations/{obs['id']}",
-                    "same_user": is_same,
-                })
+                (same_user if is_same else fresh).append(
+                    {
+                        "photo_id": photo["id"],
+                        "url": photo["url"].replace("/square.", "/medium."),
+                        "license": photo["license_code"],
+                        "attribution": photo.get("attribution", ""),
+                        "observation_url": f"https://www.inaturalist.org/observations/{obs['id']}",
+                        "same_user": is_same,
+                    }
+                )
                 if len(fresh) >= TEST_PER_CLASS:
                     return fresh
             if len(results) < 200:
@@ -141,7 +147,9 @@ def main():
 
     attributions = []
     for class_name, info in classes.items():
-        records = collect_test_records(info["taxon_id"], used_obs, used_photos, train_users)
+        records = collect_test_records(
+            info["taxon_id"], used_obs, used_photos, train_users
+        )
 
         dest_dir = TEST_DIR / class_name
         dest_dir.mkdir(parents=True, exist_ok=True)
@@ -160,14 +168,29 @@ def main():
             attributions.append({"class": class_name, **rec})
             time.sleep(0.2)
 
-        note = "" if saved >= TEST_PER_CLASS else "  ※目標より少ない（条件に合う写真が足りない）"
-        print(f"{info['name']}（{info['scientific_name']}）: {saved} 枚"
-              f"（うち学習データの撮影者 {n_same} 枚）{note}")
+        note = (
+            ""
+            if saved >= TEST_PER_CLASS
+            else "  ※目標より少ない（条件に合う写真が足りない）"
+        )
+        print(
+            f"{info['name']}（{info['scientific_name']}）: {saved} 枚"
+            f"（うち学習データの撮影者 {n_same} 枚）{note}"
+        )
 
     with open(TEST_DIR / "attribution.csv", "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=[
-            "class", "photo_id", "url", "license", "attribution", "observation_url", "same_user",
-        ])
+        writer = csv.DictWriter(
+            f,
+            fieldnames=[
+                "class",
+                "photo_id",
+                "url",
+                "license",
+                "attribution",
+                "observation_url",
+                "same_user",
+            ],
+        )
         writer.writeheader()
         writer.writerows(attributions)
 

@@ -13,19 +13,22 @@ import csv
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
-
 import numpy as np
-
 from common import BASELINE_MODEL, ROOT, TEST_DIR, ja, judge, list_images, predict_probs
 
 RESULTS_DIR = ROOT / "runs" / "eval"
 
 model_path = Path(sys.argv[1]) if len(sys.argv) > 1 else BASELINE_MODEL
-RESULTS_CSV = RESULTS_DIR / f"test_results_{model_path.parent.parent.name}.csv"  # モデルごとに別のファイル
+RESULTS_CSV = (
+    RESULTS_DIR / f"test_results_{model_path.parent.parent.name}.csv"
+)  # モデルごとに別のファイル
 
 # 写真ごとに「学習データと同じ撮影者か」を読み込む
 with open(TEST_DIR / "attribution.csv", encoding="utf-8") as f:
-    same_user = {(r["class"], r["photo_id"]): r.get("same_user") == "True" for r in csv.DictReader(f)}
+    same_user = {
+        (r["class"], r["photo_id"]): r.get("same_user") == "True"
+        for r in csv.DictReader(f)
+    }
 
 images, truths = list_images(TEST_DIR)
 if not images:
@@ -36,25 +39,29 @@ truth_idx = np.array([class_names.index(t) for t in truths])
 j = judge(probs, truth_idx)
 
 rows = []
-per_class = defaultdict(lambda: [0, 0])   # 正解数, 枚数
+per_class = defaultdict(lambda: [0, 0])  # 正解数, 枚数
 mistakes = Counter()
 top5_hits = int(j["top5_hit"].sum())
 
-for path, truth, pred_idx, conf, ok in zip(images, truths, j["pred"], j["conf"], j["correct"]):
+for path, truth, pred_idx, conf, ok in zip(
+    images, truths, j["pred"], j["conf"], j["correct"]
+):
     pred = class_names[pred_idx]
     per_class[truth][1] += 1
     if ok:
         per_class[truth][0] += 1
     else:
         mistakes[(truth, pred)] += 1
-    rows.append({
-        "file": str(path.relative_to(ROOT)),
-        "truth": ja(truth),
-        "predicted": ja(pred),
-        "confidence": round(float(conf), 4),
-        "correct": bool(ok),
-        "same_user": same_user.get((truth, path.stem), False),
-    })
+    rows.append(
+        {
+            "file": str(path.relative_to(ROOT)),
+            "truth": ja(truth),
+            "predicted": ja(pred),
+            "confidence": round(float(conf), 4),
+            "correct": bool(ok),
+            "same_user": same_user.get((truth, path.stem), False),
+        }
+    )
 
 total = len(rows)
 correct = sum(c for c, _ in per_class.values())
@@ -64,7 +71,10 @@ print(f"正解率 (top1): {correct / total:.1%}")
 print(f"上位5候補に正解が入る率 (top5): {top5_hits / total:.1%}")
 
 print("\n--- 撮影者別 ---")
-for label, flag in [("学習データと別の撮影者", False), ("学習データと同じ撮影者", True)]:
+for label, flag in [
+    ("学習データと別の撮影者", False),
+    ("学習データと同じ撮影者", True),
+]:
     group = [r for r in rows if r["same_user"] == flag]
     if group:
         acc = sum(r["correct"] for r in group) / len(group)

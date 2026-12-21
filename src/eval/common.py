@@ -9,7 +9,6 @@
 import json
 from functools import cache
 from pathlib import Path
-
 import numpy as np
 from ultralytics import YOLO
 
@@ -54,8 +53,9 @@ def list_images(split_dir: Path) -> tuple[list[Path], list[str]]:
     return images, truths
 
 
-def predict_probs(weights: Path, images: list[Path], cache_path: Path | None = None
-                  ) -> tuple[np.ndarray, list[str]]:
+def predict_probs(
+    weights: Path, images: list[Path], cache_path: Path | None = None
+) -> tuple[np.ndarray, list[str]]:
     """モデルで写真を判定し、(確率の表, クラス名の並び) を返す。
 
     確率の表は「写真の数 × 種の数」で、列の並びはクラス名の並びと同じ。
@@ -70,10 +70,20 @@ def predict_probs(weights: Path, images: list[Path], cache_path: Path | None = N
             return probs, class_names
 
     imgsz = model.overrides.get("imgsz", 224)  # 学習時の画像サイズ
-    print(f"判定中: {weights.relative_to(ROOT) if weights.is_relative_to(ROOT) else weights}"
-          f"（画像サイズ {imgsz}）")
-    rows = [r.probs.data.cpu().numpy() for r in model.predict(
-        [str(p) for p in images], imgsz=imgsz, device="cpu", verbose=False, stream=True)]
+    print(
+        f"判定中: {weights.relative_to(ROOT) if weights.is_relative_to(ROOT) else weights}"
+        f"（画像サイズ {imgsz}）"
+    )
+    rows = [
+        r.probs.data.cpu().numpy()
+        for r in model.predict(
+            [str(p) for p in images],
+            imgsz=imgsz,
+            device="cpu",
+            verbose=False,
+            stream=True,
+        )
+    ]
     probs = np.stack(rows)
     if cache_path:
         cache_path.parent.mkdir(parents=True, exist_ok=True)

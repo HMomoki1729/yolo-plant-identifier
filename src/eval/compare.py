@@ -17,11 +17,18 @@
 
 import csv
 import statistics
-
 import numpy as np
-
-from common import (BASELINE_MODEL, EVAL_DIR, ROOT, TEST_DIR, experiment_weights, ja, judge,
-                    list_images, predict_probs)
+from common import (
+    BASELINE_MODEL,
+    EVAL_DIR,
+    ROOT,
+    TEST_DIR,
+    experiment_weights,
+    ja,
+    judge,
+    list_images,
+    predict_probs,
+)
 
 PROBS_DIR = EVAL_DIR / "probs"
 
@@ -77,8 +84,11 @@ def main() -> None:
     # 単体のモデル
     single = {n: score(p, truth_idx) for n, p in probs.items()}
     # アンサンブル（確率の平均）
-    ens_probs = {e: np.mean([probs[m] for m in ms], axis=0)
-                 for e, ms in ENSEMBLES.items() if all(m in probs for m in ms)}
+    ens_probs = {
+        e: np.mean([probs[m] for m in ms], axis=0)
+        for e, ms in ENSEMBLES.items()
+        if all(m in probs for m in ms)
+    }
     ensemble = {e: score(p, truth_idx) for e, p in ens_probs.items()}
 
     n = len(images)
@@ -91,19 +101,25 @@ def main() -> None:
     ]
 
     def row(kind, name, s):
-        return (f"| {kind} | {name} | {s['top1']:.1f}% | {s['top5']:.1f}% | {s['wrong']} | "
-                f"{s['coverage']:.0f}% | {s['sure_acc']:.1f}% |")
+        return (
+            f"| {kind} | {name} | {s['top1']:.1f}% | {s['top5']:.1f}% | {s['wrong']} | "
+            f"{s['coverage']:.0f}% | {s['sure_acc']:.1f}% |"
+        )
 
     for name, s in single.items():
         lines.append(row("単体", name, s))
     for config in ["n320", "s320"]:
-        vals = [single[f"{config}_seed{s}"] for s in SEEDS if f"{config}_seed{s}" in single]
+        vals = [
+            single[f"{config}_seed{s}"] for s in SEEDS if f"{config}_seed{s}" in single
+        ]
         if len(vals) >= 2:
             top1s = [v["top1"] for v in vals]
-            lines.append(f"| 単体の平均 | {config}（{len(vals)} 個） | "
-                         f"{statistics.mean(top1s):.1f}% ± {statistics.stdev(top1s):.1f} | "
-                         f"{statistics.mean(v['top5'] for v in vals):.1f}% | "
-                         f"{statistics.mean(v['wrong'] for v in vals):.1f} | | |")
+            lines.append(
+                f"| 単体の平均 | {config}（{len(vals)} 個） | "
+                f"{statistics.mean(top1s):.1f}% ± {statistics.stdev(top1s):.1f} | "
+                f"{statistics.mean(v['top5'] for v in vals):.1f}% | "
+                f"{statistics.mean(v['wrong'] for v in vals):.1f} | | |"
+            )
     for name, s in ensemble.items():
         lines.append(row("**アンサンブル**", f"**{name}**", s))
 
@@ -118,12 +134,34 @@ def main() -> None:
         out = EVAL_DIR / f"ensemble_{name.replace('+', '_')}_results.csv"
         with open(out, "w", newline="", encoding="utf-8-sig") as f:
             w = csv.writer(f)
-            w.writerow(["file", "truth", "predicted", "confidence", "correct", "second", "second_conf"])
-            for img, t, pr, order, ok in zip(images, truth_idx, p, j["order"], j["correct"]):
-                w.writerow([img.relative_to(ROOT), ja(class_names[t]), ja(class_names[order[0]]),
-                            round(float(pr[order[0]]), 4), ok,
-                            ja(class_names[order[1]]), round(float(pr[order[1]]), 4)])
-    print(f"\n保存しました: {(EVAL_DIR / 'compare.md').relative_to(ROOT)}、ensemble_*_results.csv")
+            w.writerow(
+                [
+                    "file",
+                    "truth",
+                    "predicted",
+                    "confidence",
+                    "correct",
+                    "second",
+                    "second_conf",
+                ]
+            )
+            for img, t, pr, order, ok in zip(
+                images, truth_idx, p, j["order"], j["correct"]
+            ):
+                w.writerow(
+                    [
+                        img.relative_to(ROOT),
+                        ja(class_names[t]),
+                        ja(class_names[order[0]]),
+                        round(float(pr[order[0]]), 4),
+                        ok,
+                        ja(class_names[order[1]]),
+                        round(float(pr[order[1]]), 4),
+                    ]
+                )
+    print(
+        f"\n保存しました: {(EVAL_DIR / 'compare.md').relative_to(ROOT)}、ensemble_*_results.csv"
+    )
 
 
 if __name__ == "__main__":
