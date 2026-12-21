@@ -16,10 +16,8 @@
 """
 
 import math
-
 import numpy as np
 from ultralytics import YOLO
-
 from common import EVAL_DIR, TEST_DIR, judge, list_images
 from compare import CONF_THRESHOLD, ENSEMBLES, MODELS, PROBS_DIR
 
@@ -38,6 +36,13 @@ COMPARISONS = [
 
 # 信頼区間を出すモデル
 CI_TARGETS = ["baseline_n224", "s320_seed0", "s320_seed1", "s320_seed2", "n320x3", "s320x3", "n320x3+s320x3"]
+
+
+# ---------- 表示 ----------
+
+def format_p(p: float) -> str:
+    """p 値を表に書く形にする。0.0001 未満は「< 0.0001」と書く（0.0000 と表示しないため）。"""
+    return "< 0.0001" if p < 0.0001 else f"{p:.4f}"
 
 
 # ---------- 式 ----------
@@ -161,7 +166,7 @@ def main() -> None:
     for r in rows:
         lines.append(
             f"| {r['a']} | {r['b_name']} | {r['acc_a']:.1f}% | {r['acc_b']:.1f}% | {r['b']} | {r['c']} "
-            f"| {r['p_exact']:.4f} | {r['chi2']:.2f} | {r['p_chi2']:.4f} "
+            f"| {format_p(r['p_exact'])} | {r['chi2']:.2f} | {format_p(r['p_chi2'])} "
             f"| {'**有意**' if r['significant'] else '有意でない'} |"
         )
 
@@ -178,7 +183,7 @@ def main() -> None:
         else:
             verdict = "有意でない → ここで打ち切り"
             stopped = True
-        lines.append(f"| {rank} | {r['a']} vs {r['b_name']} | {r['p_exact']:.4f} | {limit:.4f} | {verdict} |")
+        lines.append(f"| {rank} | {r['a']} vs {r['b_name']} | {format_p(r['p_exact'])} | {limit:.4f} | {verdict} |")
 
     # ---------- 2. 確信度で絞った場合の正解率の信頼区間 ----------
     lines += [
